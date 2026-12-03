@@ -63,6 +63,7 @@ sections:
       subtitle: ''
       text: |
         - [Full-Interface DD-POD for Large-Scale Chip Thermal Simulation](/projects/ddpod-chip-thermal-rom/)
+        - [Zaijun Autoresearch: Design and Case Study (Chinese)](/projects/zaijun-autoresearch/)
         - [MaxV: Maximum-Volume Feasible Solid Search for STL Geometry](/projects/maxv/)
         - [From Flow Prediction to Trustworthy Optimization: A Neural-Operator Airfoil Design Study](/projects/trustworthy-neural-operator-airfoil-design/)
         - [A Neural-Operator Method for Rotary-Draw Tube-Bending Simulation](/projects/tube-bending-neural-operator/)

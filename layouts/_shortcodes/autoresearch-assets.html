@@ -1,0 +1,6 @@
+{{- with .Page.Resources.Get "showcase.css" -}}
+  <link rel="stylesheet" href="{{ .RelPermalink }}">
+{{- end -}}
+{{- with .Page.Resources.Get "showcase.js" -}}
+  <script defer src="{{ .RelPermalink }}"></script>
+{{- end -}}

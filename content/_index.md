@@ -70,6 +70,7 @@ sections:
       subtitle: ''
       text: |
         - [面向大规模芯片热仿真的完整界面 DD-POD 快速算法](/projects/ddpod-chip-thermal-rom/)
+        - [Zaijun Autoresearch 的设计与实测](/projects/zaijun-autoresearch/)
         - [MaxV：面向 STL 几何的最大体积可行实体搜索](/projects/maxv/)
         - [从流场预测到可信优化：一次神经算子翼型设计实验](/projects/trustworthy-neural-operator-airfoil-design/)
         - [管材绕弯成形工艺仿真的神经算子方法](/projects/tube-bending-neural-operator/)
